@@ -1,0 +1,118 @@
+.institutionsGrid {
+  gap: clamp(20px, 2.5vw, 28px);
+  align-items: stretch;
+}
+
+.institutionCard {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(22px, 2.6vw, 28px);
+  border-top: 3px solid var(--color-primary);
+  height: 100%;
+}
+
+.instCardTop {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.instEmblem {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--emblem-sky);
+  border: 1px solid var(--emblem-border);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.instEmblem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.instIconFallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  color: var(--emblem-deep);
+}
+
+.instIconFallback svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.instMetaWrap {
+  min-width: 0;
+  flex: 1;
+}
+
+.instMetaLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+.instCode {
+  color: var(--emblem-deep);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.institutionCard h3 {
+  margin: 0;
+  font-size: clamp(18.5px, 1.8vw, 21px);
+  line-height: 1.3;
+  color: var(--emblem-deep);
+  text-wrap: balance;
+}
+
+.instDesc {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.8px;
+  line-height: 1.7;
+  flex: 1;
+}
+
+.instActions {
+  padding-top: 12px;
+  border-top: 1px solid var(--emblem-border);
+}
+
+.instOfficialLink {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+@media (max-width: 540px) {
+  .instCardTop {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}

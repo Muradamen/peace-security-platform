@@ -1,0 +1,57 @@
+.anchorSection {
+  scroll-margin-top: 130px;
+}
+
+.programCard {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.programThumb {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--emblem-sky);
+}
+
+.programThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+.programBody {
+  padding: 20px 22px 24px;
+}
+
+.programBody h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.programBody p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.pillarCard h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+  color: var(--emblem-deep);
+}
+
+.pillarCard p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.awarenessCtaRow {
+  margin-top: 28px;
+}

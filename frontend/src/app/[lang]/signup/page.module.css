@@ -1,0 +1,32 @@
+.requestShell {
+  max-width: 720px;
+}
+
+.requestCard {
+  padding: 32px;
+}
+
+.requestCard h2 {
+  margin: 6px 0 12px;
+  color: var(--emblem-deep);
+  font-size: 24px;
+}
+
+.requestCard p {
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.requestActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+@media (max-width: 640px) {
+  .requestCard {
+    padding: 22px;
+  }
+}

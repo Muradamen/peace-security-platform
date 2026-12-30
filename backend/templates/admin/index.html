@@ -1,0 +1,46 @@
+{% extends "admin/index.html" %}
+{% load cms_dashboard %}
+
+{% block content %}
+{% get_cms_dashboard_stats as stats %}
+<div style="margin-bottom:24px;padding:18px 20px;background:#f4f7fb;border:1px solid #d2e3fc;border-radius:8px;">
+  <h2 style="margin:0 0 14px;color:#124075;font-size:16px;">Harari Region Peace &amp; Security CMS Overview</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:18px;">
+    <div style="background:#fff;padding:12px;border-radius:6px;border:1px solid #d2e3fc;">
+      <div style="font-size:11px;color:#5e6c84;text-transform:uppercase;">Published News</div>
+      <div style="font-size:22px;font-weight:700;color:#124075;">{{ stats.published_news }}</div>
+    </div>
+    <div style="background:#fff;padding:12px;border-radius:6px;border:1px solid #d2e3fc;">
+      <div style="font-size:11px;color:#5e6c84;text-transform:uppercase;">Draft News</div>
+      <div style="font-size:22px;font-weight:700;color:#1f5f91;">{{ stats.draft_news }}</div>
+    </div>
+    <div style="background:#fff;padding:12px;border-radius:6px;border:1px solid #d2e3fc;">
+      <div style="font-size:11px;color:#5e6c84;text-transform:uppercase;">Pending Announcements</div>
+      <div style="font-size:22px;font-weight:700;color:#1f5f91;">{{ stats.pending_announcements }}</div>
+    </div>
+    <div style="background:#fff;padding:12px;border-radius:6px;border:1px solid #d2e3fc;">
+      <div style="font-size:11px;color:#5e6c84;text-transform:uppercase;">Published Publications</div>
+      <div style="font-size:22px;font-weight:700;color:#124075;">{{ stats.published_publications }}</div>
+    </div>
+    <div style="background:#fff;padding:12px;border-radius:6px;border:1px solid #d2e3fc;">
+      <div style="font-size:11px;color:#5e6c84;text-transform:uppercase;">Active Hero Slides</div>
+      <div style="font-size:22px;font-weight:700;color:#124075;">{{ stats.active_hero_slides }}</div>
+    </div>
+    <div style="background:#fff;padding:12px;border-radius:6px;border:1px solid #d2e3fc;">
+      <div style="font-size:11px;color:#5e6c84;text-transform:uppercase;">Registered CMS Users</div>
+      <div style="font-size:22px;font-weight:700;color:#124075;">{{ stats.registered_users }}</div>
+    </div>
+  </div>
+  <div>
+    <h3 style="margin:0 0 8px;font-size:13px;color:#124075;">Recent Administrative Activities</h3>
+    <ul style="margin:0;padding-left:18px;font-size:12px;color:#172b4d;">
+      {% for entry in stats.recent_activities %}
+        <li><strong>{{ entry.username_snapshot }}</strong> — {{ entry.action }} ({{ entry.object_type }}: {{ entry.object_repr }}) at {{ entry.created_at }}</li>
+      {% empty %}
+        <li>No administrative actions logged yet.</li>
+      {% endfor %}
+    </ul>
+  </div>
+</div>
+{{ block.super }}
+{% endblock %}

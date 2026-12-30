@@ -1,0 +1,363 @@
+.lhIntroSection {
+  background: var(--surface);
+  border-bottom: 1px solid var(--emblem-border);
+}
+
+.lhIntroGrid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: clamp(24px, 4vw, 48px);
+  align-items: start;
+}
+
+.lhHeading {
+  margin: 8px 0 16px;
+  text-wrap: balance;
+}
+
+.lhParagraph {
+  margin: 0 0 14px;
+  max-width: 68ch;
+  font-size: 15.8px;
+  line-height: 1.78;
+  color: var(--text);
+}
+
+.lhParagraph:last-child {
+  margin-bottom: 0;
+}
+
+.lhHierarchyNav {
+  background: var(--color-surface);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-md);
+  padding: 20px 22px;
+}
+
+.lhHierarchyTitle {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--emblem-deep);
+}
+
+.lhHierarchyList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.lhHierarchyLink {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 10px 12px;
+  background: var(--surface);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-sm);
+  color: var(--emblem-deep);
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    border-color 0.16s ease,
+    background 0.16s ease,
+    transform 0.16s ease;
+}
+
+.lhHierarchyLink:hover {
+  border-color: var(--color-primary);
+  background: var(--emblem-sky);
+  transform: translateX(2px);
+}
+
+.lhStepCode {
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--color-primary);
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.lhStepLabel {
+  flex: 1;
+  min-width: 0;
+}
+
+.lhHierarchyLink svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.rlSection {
+  scroll-margin-top: 24px;
+}
+
+.rlGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.5vw, 28px);
+  align-items: stretch;
+}
+
+.blSection {
+  scroll-margin-top: 24px;
+  background: var(--surface);
+}
+
+.blSpotlight {
+  max-width: 560px;
+  margin-inline: auto;
+}
+
+.blCard {
+  background: var(--surface);
+  border: 1px solid var(--emblem-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.blCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(18, 64, 117, 0.14);
+  border-color: var(--color-primary);
+}
+
+.blMedia {
+  width: 100%;
+  background: var(--emblem-sky);
+}
+
+.blBody {
+  padding: clamp(22px, 3vw, 32px) clamp(20px, 3vw, 32px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.blTier {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.blName {
+  margin: 2px 0 0;
+  font-size: clamp(23px, 2.4vw, 29px);
+  font-weight: 800;
+  line-height: 1.24;
+  color: var(--emblem-deep);
+  text-wrap: balance;
+}
+
+.blDivider {
+  width: 48px;
+  height: 2px;
+  margin: 4px 0 2px;
+  border-radius: 1px;
+  background: var(--emblem-border);
+}
+
+.blPosition {
+  margin: 0;
+  max-width: 44ch;
+  font-size: clamp(15px, 1.5vw, 16.5px);
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--color-secondary);
+  text-wrap: balance;
+}
+
+.vhSection {
+  scroll-margin-top: 24px;
+}
+
+.vhGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(18px, 2.2vw, 24px);
+  align-items: stretch;
+}
+
+.lcSection {
+  background: var(--surface);
+}
+
+.lcBanner {
+  background: linear-gradient(
+    125deg,
+    #0b294d 0%,
+    var(--emblem-deep) 58%,
+    #174b73 100%
+  );
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: clamp(28px, 4.5vw, 52px);
+  box-shadow: var(--shadow-md);
+}
+
+.lcHeader {
+  max-width: 760px;
+  margin-bottom: clamp(24px, 3.5vw, 36px);
+}
+
+.lcHeading {
+  color: #ffffff;
+  margin: 10px 0 12px;
+  text-wrap: balance;
+}
+
+.lcLead {
+  margin: 0;
+  color: #dbeafe;
+  font-size: 16px;
+  line-height: 1.72;
+}
+
+.lcGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.lcCard {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(179, 209, 255, 0.25);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lcCode {
+  font-size: 12px;
+  font-weight: 800;
+  color: #93c5fd;
+  letter-spacing: 0.6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lcCard h3 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 16.5px;
+  line-height: 1.3;
+}
+
+.lcCard p {
+  margin: 0;
+  color: #dbeafe;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.lcLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.lcLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+  transition:
+    background 0.16s ease,
+    border-color 0.16s ease;
+}
+
+.lcLink:hover {
+  background: #ffffff;
+  color: var(--emblem-deep);
+  border-color: #ffffff;
+}
+
+.lcLink svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 1120px) {
+  .vhGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1024px) {
+  .rlGrid,
+  .lcGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .lhIntroGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .rlGrid,
+  .vhGrid,
+  .lcGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .lcLink {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lhHierarchyLink,
+  .blCard,
+  .lcLink {
+    transition: none;
+  }
+
+  .lhHierarchyLink:hover,
+  .blCard:hover {
+    transform: none;
+  }
+}

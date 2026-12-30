@@ -1,0 +1,426 @@
+:root {
+    /* Official Logo-Based Brand Colors */
+    --color-primary: #3186C9;
+    --color-secondary: #1F5F91;
+    --color-brand-dark: #174B73;
+    --color-brand-light: #EAF3FA;
+
+    /* Exact Brand Colors Sampled from the Official Bureau Emblem */
+    --emblem-deep: #124075;
+    --emblem-blue: #1A73E8;
+    --emblem-sky: #E8F2FF;
+    --emblem-border: #D2E3FC;
+
+    /* Neutral Colors */
+    --color-black: #000000;
+    --color-white: #FFFFFF;
+
+    /* Website Interface & Semantic UI Mapping */
+    --primary: var(--emblem-blue);
+    --deep: var(--emblem-deep);
+    --darker: #0B294D;
+    --institutional: #1B5EBE;
+    --light-blue: #66A3FF;
+    --tint-blue: var(--emblem-sky);
+
+    --color-background: #FFFFFF;
+    --color-surface: #F5F9FC;
+    --color-heading: #174B73;
+    --color-text: #263746;
+    --color-muted: #4D6172;
+    --color-text-muted: var(--color-muted);
+    --color-border: #DCE8F1;
+
+    --background: #F4F7FB;
+    --surface: #FFFFFF;
+    --border: var(--emblem-border);
+    --text: #172B4D;
+    --text-muted: #4B5970;
+
+    /* Typography & Layout */
+    --font-primary: "Inter", "Noto Sans Ethiopic", system-ui, -apple-system, Arial, Helvetica, sans-serif;
+    --container-width: 1200px;
+    --header-height: 88px;
+    --section-spacing: 80px;
+
+    /* Effects & Radii */
+    --shadow-sm: 0 2px 12px rgba(18, 64, 117, 0.08);
+    --shadow-md: 0 8px 28px rgba(18, 64, 117, 0.12);
+
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-primary);
+    color: var(--text);
+    background: var(--surface);
+    line-height: 1.65;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+}
+
+html.nav-scroll-locked,
+body.nav-scroll-locked {
+    overflow: hidden !important;
+}
+
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+#main-content {
+    flex: 1 0 auto;
+    min-height: 60vh;
+}
+
+#main-content:focus {
+    outline: none;
+}
+
+main {
+    flex: 1;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img,
+svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Container & Layout */
+.container {
+    width: min(var(--container-width), calc(100% - 40px));
+    margin-inline: auto;
+}
+
+.section {
+    padding: clamp(48px, 7vw, var(--section-spacing)) 0;
+}
+
+section[id] {
+    scroll-margin-top: 112px;
+}
+
+.bg-light {
+    background: var(--background);
+}
+
+/* Typography & Section Headings */
+.eyebrow,
+.section-label {
+    display: inline-block;
+    font-size: clamp(11px, 1.4vw, 12px);
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--institutional);
+}
+
+.light-label {
+    color: #B3D1FF;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    color: var(--deep);
+    line-height: 1.22;
+    margin-top: 0;
+    word-wrap: break-word;
+}
+
+h1 {
+    font-size: clamp(28px, 4.5vw, 54px);
+}
+
+h2 {
+    font-size: clamp(23px, 3vw, 36px);
+    margin: 10px 0 16px;
+}
+
+h3 {
+    font-size: clamp(18px, 2vw, 22px);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto clamp(28px, 4vw, 44px);
+}
+
+.section-heading p {
+    color: var(--text-muted);
+    margin: 0;
+    font-size: clamp(14.5px, 1.8vw, 16px);
+}
+
+/* Emblem & Hero Logo Sizing Across All Devices */
+.brand-emblem {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: var(--surface);
+    flex-shrink: 0;
+}
+
+.footer-emblem {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 50%;
+    background: var(--surface);
+    padding: 2px;
+    flex-shrink: 0;
+}
+
+.hero-emblem-card {
+    background: var(--surface);
+    border: 2px solid var(--primary);
+    border-radius: var(--radius-lg);
+    padding: clamp(18px, 3vw, 28px);
+    box-shadow: var(--shadow-md);
+    display: grid;
+    place-items: center;
+    max-width: 340px;
+    width: 100%;
+    margin-inline: auto;
+}
+
+.hero-emblem-card img {
+    width: 100%;
+    max-width: 260px;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+}
+
+/* Professional Buttons */
+.primary-button,
+.secondary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 24px;
+    border-radius: var(--radius-sm);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+.primary-button {
+    background: var(--deep);
+    color: var(--color-white);
+    border: 1px solid var(--deep);
+    box-shadow: 0 4px 12px rgba(18, 64, 117, 0.2);
+}
+
+.primary-button:hover {
+    background: var(--institutional);
+    border-color: var(--institutional);
+    transform: translateY(-1px);
+}
+
+.white-button {
+    background: var(--color-white);
+    color: var(--deep);
+    border-color: var(--color-white);
+}
+
+.white-button:hover {
+    background: var(--tint-blue);
+}
+
+.secondary-button {
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    color: var(--color-white);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.secondary-button:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.text-link {
+    color: var(--institutional);
+    font-weight: 700;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.15s ease;
+}
+
+.text-link:hover {
+    color: var(--deep);
+}
+
+/* Responsive Cards & Grids */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(20px, 3vw, 32px);
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(18px, 2.5vw, 28px);
+}
+
+.card {
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: clamp(18px, 3vw, 32px);
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow-wrap: break-word;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.card p {
+    color: var(--text-muted);
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* Official Notice Callout */
+.official-notice {
+    background: var(--tint-blue);
+    border-left: 4px solid var(--primary);
+    padding: 16px 20px;
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    font-size: 14px;
+    color: var(--text);
+}
+
+/* Accessibility Focus States */
+:focus-visible {
+    outline: 3px solid var(--institutional);
+    outline-offset: 2px;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    background: var(--deep);
+    color: var(--color-white);
+    padding: 12px 18px;
+    z-index: 1000;
+    font-weight: 700;
+}
+
+.skip-link:focus {
+    left: 16px;
+    top: 16px;
+}
+
+/* Tablet Breakpoint (<= 960px) */
+@media (max-width: 960px) {
+    .grid-3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-emblem-card {
+        max-width: 280px;
+    }
+}
+
+/* Mobile Breakpoint (<= 640px) */
+@media (max-width: 640px) {
+    .container {
+        width: calc(100% - 28px);
+    }
+
+    .grid-3,
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-emblem {
+        width: 44px;
+        height: 44px;
+    }
+
+    .hero-emblem-card {
+        max-width: 230px;
+        padding: 16px;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-actions .primary-button,
+    .hero-actions .secondary-button {
+        width: 100%;
+    }
+
+    .primary-button,
+    .secondary-button {
+        min-height: 44px;
+    }
+
+    section[id] {
+        scroll-margin-top: 88px;
+    }
+
+    .text-link {
+        min-height: 36px;
+    }
+}
+
+/* Extra Small Mobile Screens (<= 380px) */
+@media (max-width: 380px) {
+    .container {
+        width: calc(100% - 24px);
+    }
+
+    .brand-emblem {
+        width: 38px;
+        height: 38px;
+    }
+
+    .hero-emblem-card {
+        max-width: 195px;
+    }
+}

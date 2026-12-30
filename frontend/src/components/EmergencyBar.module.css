@@ -1,0 +1,133 @@
+.emergencyBar {
+  background: var(--darker);
+  color: #f0f6ff;
+  border-top: 1px solid rgba(102, 163, 255, 0.25);
+  border-bottom: 1px solid rgba(102, 163, 255, 0.18);
+  padding: 12px 0;
+}
+
+.emergencyBar a:focus-visible {
+  outline: 3px solid #ffd166;
+  outline-offset: 2px;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  flex-wrap: wrap;
+}
+
+.labelGroup {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #ffd166;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.title {
+  color: #ffffff;
+}
+
+.numbersList {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.numberLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-size: 13.5px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+  min-height: 36px;
+}
+
+.numberLink:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(179, 209, 255, 0.55);
+}
+
+.serviceName {
+  color: #dbeafe;
+  font-weight: 500;
+}
+
+.digits {
+  color: #ffffff;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.4px;
+}
+
+.detailsLink {
+  color: #b3d1ff;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  padding: 6px 0;
+  transition: color 0.15s ease;
+}
+
+.detailsLink:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 760px) {
+  .inner {
+    justify-content: flex-start;
+    gap: 10px 16px;
+  }
+
+  .numbersList {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .numberLink {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .numbersList {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 6px;
+  }
+
+  .numberLink {
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+    padding: 8px 6px;
+    text-align: center;
+    min-height: 48px;
+    font-size: 12px;
+  }
+
+  .digits {
+    font-size: 15px;
+  }
+
+  .detailsLink {
+    font-size: 12.5px;
+  }
+}

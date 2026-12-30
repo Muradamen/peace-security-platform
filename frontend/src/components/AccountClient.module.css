@@ -1,0 +1,128 @@
+.accountShell {
+  max-width: 720px;
+}
+
+.accountCard {
+  padding: 32px;
+}
+
+.accountCard h2 {
+  margin: 6px 0 10px;
+  color: var(--emblem-deep);
+  font-size: 24px;
+}
+
+.accountCard > p {
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.profileHeading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.accountIdentifiers {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 22px;
+  padding: 14px 16px;
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-sm);
+  background: var(--emblem-sky);
+}
+
+.accountIdentifiers div {
+  display: grid;
+  grid-template-columns: minmax(110px, 1fr) 2fr;
+  gap: 12px;
+}
+
+.accountIdentifiers dt {
+  color: var(--text-muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.accountIdentifiers dd {
+  margin: 0;
+  color: var(--emblem-deep);
+  overflow-wrap: anywhere;
+}
+
+.profileForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.profileForm label {
+  display: grid;
+  gap: 6px;
+  color: var(--emblem-deep);
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.profileForm input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 13px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font: inherit;
+}
+
+.profileForm input:focus {
+  outline: none;
+  border-color: var(--emblem-blue);
+}
+
+.profileForm button,
+.profileStatus {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.secondaryButton {
+  min-height: 44px;
+  padding: 10px 18px;
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--emblem-deep);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profileStatus {
+  margin: 0;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--emblem-sky);
+  color: var(--emblem-deep);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.isError {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+@media (max-width: 640px) {
+  .accountCard {
+    padding: 22px;
+  }
+
+  .profileForm {
+    grid-template-columns: 1fr;
+  }
+}

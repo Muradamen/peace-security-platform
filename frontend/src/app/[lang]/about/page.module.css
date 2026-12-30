@@ -1,0 +1,84 @@
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.bodyP {
+  color: var(--color-text-muted);
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.aboutBannerFrame {
+  margin: 24px 0 0;
+  background: var(--surface);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.aboutBannerFrame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+.aboutBannerFrame figcaption {
+  padding: 10px 16px;
+  background: var(--emblem-sky);
+  border-top: 1px solid var(--emblem-border);
+  color: var(--emblem-deep);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.pillarsBox h3 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: var(--emblem-deep);
+}
+
+.pillarsList {
+  display: grid;
+  gap: 16px;
+}
+
+.pillarCard {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.pillarNum {
+  background: var(--emblem-sky);
+  color: var(--emblem-deep);
+  font-weight: 800;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.pillarCard h4 {
+  margin: 0 0 6px;
+  font-size: 16.5px;
+  color: var(--emblem-deep);
+}
+
+.pillarCard p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 900px) {
+  .aboutGrid {
+    grid-template-columns: 1fr;
+  }
+}

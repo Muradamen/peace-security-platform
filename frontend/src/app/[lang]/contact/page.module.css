@@ -1,0 +1,57 @@
+.anchorSection {
+  scroll-margin-top: 130px;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 44px;
+  align-items: start;
+}
+
+.contactGrid > * {
+  min-width: 0;
+}
+
+.introText {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.infoCards {
+  display: grid;
+  gap: 16px;
+}
+
+.infoItem {
+  padding: 20px 24px;
+}
+
+.infoItem p,
+.infoItem a {
+  overflow-wrap: anywhere;
+}
+
+.infoItem strong {
+  display: block;
+  color: var(--deep);
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.formCard h3 {
+  margin-bottom: 20px;
+  font-size: 21px;
+}
+
+@media (max-width: 900px) {
+  .contactGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .anchorSection {
+    scroll-margin-top: 96px;
+  }
+}

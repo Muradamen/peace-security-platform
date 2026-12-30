@@ -1,0 +1,54 @@
+services:
+  database:
+    image: postgres:17-alpine
+    container_name: harari-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-harari_cms_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: ${POSTGRES_DB:-harari_peace_cms}
+    volumes:
+      - postgres_data_v17:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-harari_cms_user} -d ${POSTGRES_DB:-harari_peace_cms}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    networks:
+      - harari-backend
+
+  django:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: harari-django-cms
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      POSTGRES_HOST: database
+      POSTGRES_PORT: 5432
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      database:
+        condition: service_healthy
+    volumes:
+      - django_media:/app/media
+      - django_static:/app/staticfiles
+    command: >
+      sh -c "python manage.py migrate --noinput &&
+             python manage.py collectstatic --noinput &&
+             gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3"
+    networks:
+      - harari-backend
+
+volumes:
+  postgres_data_v17:
+  django_media:
+  django_static:
+
+networks:
+  harari-backend:
+    driver: bridge

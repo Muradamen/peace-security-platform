@@ -1,0 +1,75 @@
+.eventCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eventMeta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--emblem-blue);
+}
+
+.eventCard h3 {
+  margin: 0;
+  font-size: 18.5px;
+  color: var(--emblem-deep);
+}
+
+.eventCard p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.eventLink {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.emptyCmsBox {
+  background: var(--surface);
+  border: 1px dashed var(--emblem-border);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.offlineNote {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--color-secondary);
+}
+
+.relatedActions {
+  margin-top: 36px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.outlineButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--emblem-deep);
+  border: 1px solid var(--emblem-border);
+  background: var(--emblem-sky);
+}
+
+@media (max-width: 540px) {
+  .relatedActions a {
+    width: 100%;
+    min-height: 44px;
+  }
+}

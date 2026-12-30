@@ -1,0 +1,957 @@
+.outlineButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--emblem-deep);
+  border: 1px solid var(--emblem-border);
+  background: var(--emblem-sky);
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.outlineButton:hover {
+  background: #dcebff;
+  border-color: var(--emblem-blue);
+}
+
+/* 3. About the Bureau */
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: clamp(28px, 4vw, 52px);
+  align-items: center;
+}
+
+.aboutGrid > *,
+.leadershipPanel > *,
+.awarenessGrid > *,
+.contactSectionGrid > * {
+  min-width: 0;
+}
+
+.aboutLeadParagraph {
+  color: var(--emblem-deep);
+  font-weight: 600;
+  font-size: 16.5px;
+  margin-bottom: 14px;
+}
+
+.aboutParagraphs {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+
+.aboutParagraphs p {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.75;
+  font-size: 15.5px;
+}
+
+.mvInlineGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.mvMiniCard {
+  padding: 18px 20px;
+  background: var(--emblem-sky);
+  border-color: var(--emblem-border);
+}
+
+.mvMiniCard p {
+  margin: 8px 0 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.inlineLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+
+.aboutLogoShowcase {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.aboutLogoStage {
+  position: relative;
+  padding: clamp(26px, 3.5vw, 38px) clamp(20px, 3vw, 32px) clamp(24px, 3vw, 32px);
+  background: linear-gradient(155deg, #0b294d 0%, var(--emblem-deep) 56%, #1f5f91 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+  overflow: hidden;
+}
+
+.aboutLogoStage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(circle at center, rgba(0, 0, 0, 0.85) 20%, transparent 82%);
+  pointer-events: none;
+}
+
+.aboutLogoKicker {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.aboutLogoRule {
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.aboutLogoEyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #cfe2ff;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.aboutLogoPlinth {
+  position: relative;
+  z-index: 1;
+  width: clamp(188px, 22vw, 238px);
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 12px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow: 0 18px 40px rgba(6, 22, 43, 0.36);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.aboutLogoPlinth::before {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  pointer-events: none;
+}
+
+.aboutLogoShowcase:hover .aboutLogoPlinth {
+  transform: translateY(-2px);
+}
+
+.aboutLogoPlinth img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+  display: block;
+}
+
+.aboutLogoMotto {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: rgba(255, 255, 255, 0.94);
+  text-align: center;
+  text-wrap: balance;
+}
+
+.aboutLogoMeta {
+  background: var(--surface);
+  border-top: 1px solid var(--emblem-border);
+  padding: 20px 22px;
+  display: grid;
+  gap: 16px;
+}
+
+.aboutLogoIdentity {
+  display: grid;
+  gap: 4px;
+}
+
+.aboutLogoIdentity strong {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--emblem-deep);
+  line-height: 1.3;
+}
+
+.aboutLogoIdentity span {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.aboutLogoSpecs {
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--emblem-border);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.aboutSpecItem {
+  display: grid;
+  gap: 3px;
+}
+
+.aboutSpecItem dt {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+  color: var(--text-muted);
+}
+
+.aboutSpecItem dd {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--emblem-deep);
+  line-height: 1.35;
+}
+
+.tabularNums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 640px) {
+  .aboutLogoEyebrow {
+    white-space: normal;
+    text-align: center;
+  }
+
+  .aboutLogoSpecs {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .aboutLogoPlinth {
+    transition: none;
+  }
+}
+
+/* 4. Three Central Institutional Pillars */
+.pillarVisualCard {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.pillarVisualCard:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--emblem-blue);
+}
+
+.pillarPhotoWrap {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--emblem-sky);
+}
+
+.pillarPhotoWrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  transition: transform 0.35s ease;
+}
+
+.pillarVisualCard:hover .pillarPhotoWrap img {
+  transform: scale(1.04);
+}
+
+.pillarCardBody {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.pillarIconBox {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  background: var(--emblem-sky);
+  border: 1px solid var(--emblem-border);
+  display: grid;
+  place-items: center;
+  color: var(--emblem-blue);
+}
+
+.pillarIconBox svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pillarCardBody h3 {
+  margin: 4px 0 0;
+  font-size: 20px;
+}
+
+.pillarCardBody p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.cardLink {
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+/* 5. Message from the Bureau Head */
+.leadershipPanel {
+  display: grid;
+  grid-template-columns: minmax(220px, 310px) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 44px);
+  align-items: center;
+}
+
+.leadershipMedia {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.leadershipPortrait {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--emblem-border);
+}
+
+.leadershipPortraitMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  background: var(--emblem-sky);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-sm);
+}
+
+.leadershipPortraitMeta strong {
+  color: var(--emblem-deep);
+  font-size: 15px;
+}
+
+.leadershipPortraitMeta span {
+  color: var(--text-muted);
+  font-size: 12.5px;
+  line-height: 1.4;
+}
+
+.leadershipMetaRow,
+.metaLine {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.metaNote {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.metaCategory {
+  color: var(--emblem-blue);
+  font-weight: 700;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.9px;
+}
+
+.metaSep {
+  color: var(--color-muted);
+}
+
+.leadershipBody h2 {
+  margin: 8px 0 6px;
+}
+
+.leadershipRole {
+  color: var(--emblem-deep);
+  font-weight: 700;
+  font-size: 14.5px;
+  margin: 0 0 16px;
+}
+
+.leadershipQuote {
+  margin: 0 0 20px;
+  padding: 18px 22px;
+  background: var(--emblem-sky);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-md);
+  color: var(--text);
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+.leadershipCmsNotice {
+  margin-bottom: 20px;
+}
+
+.leadershipHierarchyPreview {
+  margin: 0 0 20px;
+  padding: 14px 16px;
+  background: var(--color-surface);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-sm);
+}
+
+.hierarchyPreviewLabel {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.hierarchyPreviewList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.hierarchyPreviewList li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--emblem-deep);
+  line-height: 1.4;
+}
+
+.hierarchyTierTag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+@media (max-width: 860px) {
+  .leadershipPanel {
+    grid-template-columns: 1fr;
+  }
+
+  .hierarchyPreviewList {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+/* 6. Our Institutional Responsibilities */
+.responsibilityCard {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.responsibilityCard:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--emblem-blue);
+}
+
+.responsibilityThumb {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--emblem-sky);
+}
+
+.responsibilityThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.responsibilityCode {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(15, 53, 100, 0.88);
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.responsibilityBody {
+  padding: 20px 22px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.responsibilityTitleRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.responsibilityIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: var(--emblem-sky);
+  border: 1px solid var(--emblem-border);
+  color: var(--emblem-blue);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.responsibilityIcon svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.responsibilityTitleRow h3 {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.responsibilityBody p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.legalDisclaimer {
+  margin: 26px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+/* 7. Stakeholder Collaboration */
+.stakeholdersGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.stakeholderCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+}
+
+.stakeholderCard h3 {
+  margin: 0;
+  font-size: 16.5px;
+}
+
+.stakeholderCard p {
+  margin: 0;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.serviceCode {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 4px 10px;
+  background: var(--emblem-sky);
+  color: var(--emblem-deep);
+  border: 1px solid var(--emblem-border);
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+}
+
+/* 8. Latest News */
+.editorialNewsLayout {
+  display: grid;
+  gap: 24px;
+}
+
+.featuredStoryCard {
+  padding: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: stretch;
+}
+
+.featuredStoryThumb {
+  display: block;
+  min-height: 280px;
+  background: var(--emblem-sky);
+}
+
+.featuredStoryThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+}
+
+.featuredStoryBody {
+  padding: clamp(22px, 3vw, 34px);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  justify-content: center;
+}
+
+.featuredStoryBody h3 {
+  font-size: clamp(21px, 2.3vw, 26px);
+  margin: 0;
+}
+
+.secondaryStoriesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+  gap: 24px;
+}
+
+.sectionFooterActions {
+  margin-top: 32px;
+  display: flex;
+  justify-content: center;
+}
+
+/* 9. Announcements & Events */
+.publicInfoPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.panelHeader {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 12px;
+}
+
+.panelHeader h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.infoList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.infoList li {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.infoList li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.infoItemHead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+/* 10. Publications */
+.pubCategoriesStrip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.pubCategoryTile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  color: var(--emblem-deep);
+  font-size: 14px;
+  font-weight: 700;
+  transition:
+    border-color 0.18s ease,
+    background 0.18s ease,
+    transform 0.18s ease;
+}
+
+.pubCategoryTile:hover {
+  background: var(--emblem-sky);
+  border-color: var(--emblem-blue);
+  transform: translateY(-2px);
+}
+
+.pubCategoryTile svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: var(--emblem-blue);
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+.pubCard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pubCard h3 {
+  margin: 2px 0 0;
+  font-size: 18.5px;
+}
+
+/* 11. Public Awareness Band */
+.awarenessBand {
+  background: linear-gradient(125deg, #0b294d 0%, var(--emblem-deep) 60%, #174b73 100%);
+  color: #ffffff;
+}
+
+.awarenessGrid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(28px, 4vw, 52px);
+  align-items: center;
+}
+
+.awarenessCopy h2 {
+  color: #ffffff;
+}
+
+.awarenessLead {
+  color: #dbeafe;
+  font-size: 16px;
+  margin: 0 0 22px;
+}
+
+.awarenessThemesList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 26px;
+  display: grid;
+  gap: 14px;
+}
+
+.awarenessThemesList li {
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(179, 209, 255, 0.25);
+}
+
+.awarenessThemesList strong {
+  display: block;
+  color: #ffffff;
+  font-size: 15.5px;
+  margin-bottom: 4px;
+}
+
+.awarenessThemesList p {
+  margin: 0;
+  color: #d6e8ff;
+  font-size: 14px;
+}
+
+.awarenessMedia {
+  margin: 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow-md);
+}
+
+.awarenessMedia img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+/* 13. Contact & Public Communication */
+.contactSectionGrid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: clamp(28px, 4vw, 48px);
+  align-items: start;
+}
+
+.contactLead {
+  color: var(--text-muted);
+  margin: 0 0 22px;
+}
+
+.contactCardsStack {
+  display: grid;
+  gap: 14px;
+}
+
+.contactInfoTile {
+  padding: 18px 20px;
+}
+
+.contactInfoTile strong {
+  display: block;
+  color: var(--emblem-deep);
+  font-size: 14.5px;
+  margin-bottom: 4px;
+}
+
+.contactInfoTile p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.homepageFormCard h3 {
+  margin: 0 0 18px;
+  font-size: 21px;
+}
+
+/* Empty States */
+.emptyCmsBox {
+  background: var(--surface);
+  border: 1px dashed var(--emblem-border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.emptyCmsBox p {
+  margin: 0;
+}
+
+.offlineSubnote {
+  margin-top: 8px;
+  font-size: 13px;
+  color: var(--color-secondary);
+}
+
+.emptyInlineMsg {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  margin: 0;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .aboutGrid,
+  .awarenessGrid,
+  .featuredStoryCard,
+  .contactSectionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .stakeholdersGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pubCategoriesStrip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .mvInlineGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .stakeholdersGrid,
+  .pubCategoriesStrip {
+    grid-template-columns: 1fr;
+  }
+}

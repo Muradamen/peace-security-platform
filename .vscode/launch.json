@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "command": "npm run dev",
+      "name": "Frontend Dev Server (Next.js :3000)",
+      "request": "launch",
+      "type": "node-terminal"
+    },
+    {
+      "command": "python3 apps/api/manage.py runserver 0.0.0.0:8000",
+      "name": "Backend Dev Server (Django :8000)",
+      "request": "launch",
+      "type": "node-terminal"
+    }
+  ]
+}

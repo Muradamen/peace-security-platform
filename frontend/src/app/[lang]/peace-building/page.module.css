@@ -1,0 +1,96 @@
+.anchorSection {
+  scroll-margin-top: 130px;
+}
+
+.initiativeCard {
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.initiativeThumb {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--emblem-sky);
+}
+
+.initiativeThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+.initiativeBody {
+  padding: 20px 22px 24px;
+}
+
+.initiativeBody h3 {
+  margin: 0 0 8px;
+  font-size: 18px;
+}
+
+.initiativeBody p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.65;
+}
+
+.splitPanel {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.bodyCopy {
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  font-size: 16px;
+}
+
+.prioritiesHeader {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+
+.partnerSealImg {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid var(--emblem-border);
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.prioritiesHeader h3 {
+  margin: 0;
+}
+
+.partnerSublabel {
+  display: block;
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.checkList {
+  margin: 14px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 10px;
+  color: var(--text);
+  font-size: 15px;
+}
+
+@media (max-width: 900px) {
+  .splitPanel {
+    grid-template-columns: 1fr;
+  }
+}

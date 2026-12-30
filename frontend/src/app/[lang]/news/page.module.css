@@ -1,0 +1,33 @@
+.socialFeedBox {
+  margin-top: 48px;
+  background: var(--tint-blue);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.socialFeedBox h3 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.socialFeedBox p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 14.5px;
+}
+
+@media (max-width: 540px) {
+  .socialFeedBox {
+    padding: 20px;
+  }
+
+  .socialFeedBox a {
+    width: 100%;
+  }
+}

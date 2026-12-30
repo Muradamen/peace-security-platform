@@ -1,0 +1,49 @@
+.historyGrid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.historyBox p {
+  color: var(--text-muted);
+  font-size: 16.5px;
+  line-height: 1.8;
+  margin-bottom: 18px;
+}
+
+.historyGallery {
+  display: grid;
+  gap: 18px;
+}
+
+.historyFigure {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.historyFigure img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+.historyFigure figcaption {
+  padding: 10px 16px;
+  background: var(--emblem-sky);
+  border-top: 1px solid var(--emblem-border);
+  color: var(--emblem-deep);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+@media (max-width: 900px) {
+  .historyGrid {
+    grid-template-columns: 1fr;
+  }
+}

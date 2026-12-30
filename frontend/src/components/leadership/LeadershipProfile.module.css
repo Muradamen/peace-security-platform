@@ -1,0 +1,174 @@
+.lpCard {
+  background: var(--surface);
+  border: 1px solid var(--emblem-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition:
+    transform 0.18s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.18s ease,
+    border-color 0.18s ease;
+}
+
+.lpCard:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-primary);
+}
+
+.regional {
+  border-top: 3px solid var(--emblem-deep);
+  box-shadow: var(--shadow-md);
+}
+
+.regional .lpBody {
+  padding: clamp(20px, 2.4vw, 26px);
+  gap: 8px;
+}
+
+.regional .lpName {
+  font-size: clamp(20px, 1.9vw, 24px);
+}
+
+.regional .lpPosition {
+  font-size: 14.8px;
+}
+
+.bureauHead {
+  display: grid;
+  grid-template-columns: minmax(280px, 410px) minmax(0, 1fr);
+  gap: clamp(24px, 3.8vw, 44px);
+  padding: clamp(22px, 3.2vw, 36px);
+  align-items: center;
+  border-top: 3px solid var(--color-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.bureauHead > * {
+  min-width: 0;
+}
+
+.bureauHead .lpBody {
+  padding: 0;
+  gap: 10px;
+}
+
+.bureauHead .lpName {
+  font-size: clamp(22px, 2.4vw, 28px);
+}
+
+.bureauViceHead .lpBody {
+  padding: 20px 22px 24px;
+  gap: 6px;
+}
+
+.bureauViceHead .lpName {
+  font-size: 18.5px;
+}
+
+.bureauViceHead .lpPosition {
+  font-size: 13.8px;
+}
+
+.lpBody {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.lpMeta {
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.9px;
+  text-transform: uppercase;
+  color: var(--color-primary);
+}
+
+.lpName {
+  margin: 2px 0 0;
+  color: var(--emblem-deep);
+  font-weight: 800;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.lpPosition {
+  margin: 0;
+  color: var(--color-secondary);
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.lpPortfolio {
+  margin: 8px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--emblem-border);
+  font-size: 13.5px;
+  color: var(--text);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.lpPortfolioKey {
+  font-weight: 700;
+  color: var(--emblem-deep);
+}
+
+.lpBio {
+  margin: 8px 0 0;
+  font-size: 15px;
+  line-height: 1.72;
+  color: var(--text);
+  max-width: 62ch;
+}
+
+.lpUnpublishedNote {
+  margin: 10px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--emblem-border);
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.lpActions {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.lpBtnIcon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (max-width: 860px) {
+  .bureauHead {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .lpActions a {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lpCard {
+    transition: none;
+  }
+
+  .lpCard:hover {
+    transform: none;
+  }
+}

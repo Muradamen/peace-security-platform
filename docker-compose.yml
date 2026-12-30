@@ -1,0 +1,5 @@
+# Root Docker Compose entrypoint referencing the canonical infra definition.
+# Run: docker compose up --build
+
+include:
+  - path: infra/docker/docker-compose.yml

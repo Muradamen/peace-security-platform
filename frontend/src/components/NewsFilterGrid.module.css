@@ -1,0 +1,57 @@
+.filterBar {
+  margin-bottom: 32px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  max-width: 680px;
+}
+
+.searchInput,
+.categorySelect {
+  padding: 12px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 14.5px;
+  color: var(--text);
+  background: #ffffff;
+}
+
+.searchInput {
+  flex: 1 1 280px;
+  min-width: 0;
+}
+
+.categorySelect {
+  min-width: 190px;
+}
+
+.searchInput:focus,
+.categorySelect:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.emptyCmsBox {
+  background: var(--surface);
+  border: 1px dashed var(--emblem-border);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.offlineNote {
+  font-size: 13px;
+  color: var(--color-secondary);
+  margin-top: 8px;
+}
+
+@media (max-width: 540px) {
+  .searchInput,
+  .categorySelect {
+    flex: 1 1 100%;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+  }
+}

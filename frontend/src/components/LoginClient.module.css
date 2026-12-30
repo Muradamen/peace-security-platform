@@ -1,0 +1,82 @@
+.authShell {
+  max-width: 560px;
+}
+
+.authCard {
+  padding: 32px;
+}
+
+.authCard h2 {
+  margin: 6px 0 10px;
+  color: var(--emblem-deep);
+  font-size: 24px;
+}
+
+.authLead {
+  margin: 0 0 22px;
+  color: var(--text-muted);
+  line-height: 1.65;
+}
+
+.authForm {
+  display: grid;
+  gap: 16px;
+}
+
+.authForm label {
+  display: grid;
+  gap: 6px;
+  color: var(--emblem-deep);
+  font-size: 13.5px;
+  font-weight: 700;
+}
+
+.authForm input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 13px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font: inherit;
+}
+
+.authForm input:focus {
+  outline: none;
+  border-color: var(--emblem-blue);
+}
+
+.authForm button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.authStatus {
+  margin: 14px 0 0;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--emblem-sky);
+  color: var(--emblem-deep);
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.isError {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.authHelp {
+  margin: 22px 0 0;
+  font-size: 14px;
+}
+
+.authHelp a {
+  margin-left: 5px;
+}
+
+@media (max-width: 640px) {
+  .authCard {
+    padding: 22px;
+  }
+}

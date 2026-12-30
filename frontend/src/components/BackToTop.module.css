@@ -1,0 +1,43 @@
+.backToTopBtn {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 900;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--emblem-deep);
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  box-shadow: var(--shadow-md);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  font-weight: 800;
+  text-decoration: none;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(10px);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.isVisible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.backToTopBtn:hover {
+  background: var(--emblem-blue);
+  color: #ffffff;
+}
+
+@media (max-width: 640px) {
+  .backToTopBtn {
+    right: 16px;
+    bottom: 16px;
+  }
+}

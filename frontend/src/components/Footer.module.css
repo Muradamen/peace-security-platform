@@ -1,0 +1,252 @@
+.siteFooter {
+  background: var(--emblem-deep);
+  color: var(--emblem-sky);
+  padding-top: 3.5rem;
+  border-top: 3px solid var(--emblem-blue);
+  font-size: 13px;
+}
+
+.footerContainer {
+  width: min(100% - 40px, 1240px);
+  margin-inline: auto;
+  box-sizing: border-box;
+}
+
+.footerGrid {
+  display: grid;
+  grid-template-columns: 1.45fr 0.95fr 0.95fr 1.25fr;
+  gap: 2.25rem;
+  padding-bottom: 2.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.footerBrand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  margin-bottom: 1rem;
+  border-radius: var(--radius-sm);
+}
+
+.footerEmblem {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  padding: 2px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: var(--color-white);
+  flex-shrink: 0;
+}
+
+.footerBrandText {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  line-height: 1.25;
+}
+
+.footerBrandText strong {
+  color: var(--color-white);
+  font-size: 14.5px;
+  font-weight: 800;
+}
+
+.footerBrandText span {
+  color: var(--light-blue);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.footerDesc {
+  color: var(--emblem-sky);
+  line-height: 1.65;
+  margin: 0 0 1.15rem;
+  font-size: 12.5px;
+}
+
+.footerMottoBox {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(102, 163, 255, 0.35);
+  border-radius: var(--radius-md);
+  padding: 12px 15px;
+}
+
+.footerMottoLabel {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--light-blue);
+  margin-bottom: 4px;
+}
+
+.footerMottoLines {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.footerMottoLines span {
+  color: var(--color-white);
+  font-size: 13.5px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.footerHeading {
+  color: var(--color-white);
+  font-size: 13.5px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 1.15rem;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.footerLinks,
+.footerContactList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.footerLinks a {
+  color: var(--emblem-sky);
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+  display: inline-block;
+  padding-block: 2px;
+}
+
+.footerLinks a:hover {
+  color: var(--color-white);
+  transform: translateX(3px);
+  text-decoration: underline;
+}
+
+.footerContactList li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--emblem-sky);
+  line-height: 1.45;
+}
+
+.footerContactList svg {
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  margin-top: 3px;
+  fill: none;
+  stroke: var(--light-blue);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.contactEntry {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.contactLabel {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--light-blue);
+}
+
+.contactLinksStack {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.contactPending {
+  color: var(--color-brand-light);
+  opacity: 0.9;
+  font-size: 12px;
+}
+
+.footerContactList a {
+  color: var(--color-white);
+  text-decoration: none;
+  transition: color 0.2s ease;
+  word-break: break-word;
+}
+
+.footerContactList a:hover {
+  color: var(--emblem-sky);
+  text-decoration: underline;
+}
+
+.footerSocialBlock {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footerSocialLabel {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: var(--light-blue);
+}
+
+.siteFooter a:focus-visible {
+  outline: 2px solid var(--light-blue);
+  outline-offset: 2px;
+  border-radius: 3px;
+}
+
+.footerBottom {
+  padding: 1.35rem 0;
+  text-align: center;
+  color: var(--emblem-sky);
+  font-size: 12px;
+}
+
+.footerBottom p {
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .footerGrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .footerContainer {
+    width: calc(100% - 28px);
+  }
+
+  .footerGrid {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .siteFooter {
+    padding-top: 2.5rem;
+  }
+
+  .footerLinks a {
+    padding-block: 4px;
+  }
+}
